@@ -1,0 +1,124 @@
+{
+"job_details": {
+"name": "Full Stack Python Developer",
+"client_selection": "NextGen Innovators Pvt Ltd",
+"department_ids": [452],
+"location": "Mumbai, Maharashtra",
+"experience_from": 3.0,
+"experience_to": 6.0,
+"budget_from": 10.0,
+"budget_to": 16.0,
+"no_of_recruitment": 5,
+"gender": "any"
+},
+
+"candidate_preferences": {
+"language_id": 1,
+"skills": "Python, Django, Odoo, React, PostgreSQL, Docker",
+"certifications": "Not mandatory",
+"required_qualifications": "B.E./B.Tech in Computer Science or IT."
+},
+
+"screening_questions": {
+"screening_notice_period": "30 days",
+"screening_immediate_joining": true,
+"screening_relocation_preference": true,
+"screening_work_authorization": true,
+"screening_questions": [
+"Have you created custom Odoo modules from scratch?",
+"Can you explain your experience with Docker and containerization?",
+"Are you comfortable working on both frontend and backend?"
+]
+},
+
+"job_description": {
+"about_the_role": "A great opportunity for a mid-level Python developer to work on cutting-edge enterprise applications.",
+"key_responsibilities": "1. Write clean, maintainable Python code.\n2. Develop APIs and integrate with third-party services.\n3. Participate in code reviews and architectural discussions."
+},
+
+"communication_preferences": {
+"comm_email": true,
+"comm_sms": true,
+"comm_whatsapp": true,
+"comm_reminders": true,
+},
+
+"company_details": {
+"company_overview": "NextGen Innovators is a forward-thinking IT consulting firm helping businesses digitally transform.",
+"company_logo": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+"company_email": "hr@nextgeninnovators.in",
+"company_website": "https://www.nextgeninnovators.in",
+"company_phone": "+91 8899001122"
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+Job Apply Form 
+
+{
+
+  "job_id": 890,
+
+  "candidate_name": "Neha Sharma",
+
+  "email": "neha.sharma@example.com",
+
+  "contact_no": "9812233445",
+
+  "gender": "female",
+
+  "current_company": "Innovate Tech Labs",
+
+  "current_designation": "Senior UI Engineer",
+
+  "total_experience": 5.0,
+
+  "relevant_experience": 4.5,
+
+  "current_ctc": 11.2,
+
+  "expected_ctc": 16.5,
+
+  "notice_period": 15,
+
+  "specialization": "Computer Science & Engineering",
+
+  "remarks": "Strong profile with extensive React and Odoo frontend development experience.",
+
+  "resume_name": "neha_sharma_resume.pdf",
+
+  "resume": "",
+
+  "screening_answers": [
+
+    {
+
+      "question": "Are you comfortable working in Hybrid mode?",
+
+      "answer": "Yes, completely comfortable with hybrid work setup."
+
+    },
+
+    {
+
+      "question": "Do you have experience in Python and Odoo?",
+
+      "answer": "Yes, I have worked on Odoo JS framework (OWL) and custom backend modules."
+
+    }
+
+  ]
+
+}
+
